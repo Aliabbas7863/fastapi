@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-dotenv
+sqlalchemy
+alembic
+httpx
+pytest
+pytest-asyncio
+passlib
+bcrypt==4.0.1
+
+python-jose[cryptography]
+python-multipart
